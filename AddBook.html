@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<form action="MainServlet" method="post">
+	<h1>Enter Book Details</h1>
+	<p>ISBN Number:</p>
+	<input type="text" name="isbn" />
+	<p>Book Name:</p>
+	<input type="text" name="bname" />
+	<p>Book Type:</p>
+	<select name="type">
+	<option value="G">General</option>
+	<option value="T">Technical</option>
+	</select>
+	<p>Author:</p>
+	<select name="author">
+	<option value="RobinSharma">RobinSharma</option>
+	<option value="R.K.Narayan">R.K.Narayan</option>
+	<option value="Paulo Coelho">Paulo Coelho</option>
+	</select>
+	<p>Book Cost:</p>
+	<input type="number" name="cost" />
+	<button type="submit">Add Book</button>
+	<input type="hidden" name="operation" value="addBook">
+</form>
+</body>
+</html>
